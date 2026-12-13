@@ -5,3 +5,7 @@ node_modules/
 .env.local
 supabase/.branches/
 supabase/.temp/
+
+# Agent worktrees (see nixos-config docs/workflow.md)
+.claude/worktrees/
+.worktrees/
